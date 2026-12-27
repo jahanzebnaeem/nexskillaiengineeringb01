@@ -21,3 +21,19 @@ print(type(isStudent))
 name = "Jahanzeb" # String
 print(name)
 print(type(name))
+
+# Naming Conventions
+# camelCase
+firstName = "Jahanzeb"
+print(firstName)
+
+# PascalCase
+FirstName = "Jahanzeb"
+print(FirstName)
+
+# snake_case
+first_name = "Jahanzeb"
+print(first_name)
+
+# kebab-case (not allowed in Python variable names)
+
