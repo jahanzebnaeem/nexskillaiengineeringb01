@@ -55,9 +55,18 @@
 #     print("You are an adult.")
 print("Please enter your age:")
 age = int(input())
-if age < 13:
-    print("You are a child.")
-elif age < 20:
-    print("You are a teenager.")
-else:
-    print("You are an adult.")
+# if age < 13:
+#     print("You are a child.")
+# elif age < 20:
+#     print("You are a teenager.")
+# else:
+#     print("You are an adult.")
+
+# Switch Case (Python 3.10+)
+match age:
+    case age if age < 13:
+        print("You are a child.")
+    case age if age < 20:
+        print("You are a teenager.")
+    case _:
+        print("You are an adult.")
